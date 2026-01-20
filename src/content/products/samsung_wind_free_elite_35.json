@@ -1,0 +1,20 @@
+{
+  "brand": "Samsung",
+  "model": "AR12CXCAAWKNEU",
+  "capacity_kw": 3.5,
+  "specs": {
+    "seer": 8.5,
+    "scop": 4.6,
+    "energy_class": "A+++",
+    "noise_dba_min": 19,
+    "noise_dba_max": 40,
+    "warranty_years": 5
+  },
+  "engineer_verdict": "Absolutny król do sypialni. 23 tysiące mikrootworów to nie marketing, to fizyczna eliminacja przeciągu. Jeśli klient boi się przewiania, instalujemy tylko to.",
+  "tech": [
+    "WindFree",
+    "Tri-Care Filter",
+    "AI Auto Comfort"
+  ],
+  "source": "https://samsung-climatesolutions.com"
+}

@@ -1,0 +1,85 @@
+{
+  "brand": {
+    "name": "ICE SERVICE Piotr Małek",
+    "tone": "Neighborly Engineer (Sąsiedzki Inżynier)",
+    "mission": "No-Cwaniactwo HVAC Engineering in Małopolska",
+    "colors": {
+      "primary": "#1A1A1B",
+      "secondary": "#1c1c1c",
+      "accent": "#ff6600",
+      "ice_blue": "#00d4ff"
+    },
+    "voice_compliance": {
+      "forbidden_words": [
+        "kompleksowa",
+        "najwyższa jakość",
+        "lider rynku",
+        "szeroki wachlarz"
+      ],
+      "tone_anchors": [
+        "Sąsiedzki",
+        "Inżynieryjny",
+        "Piotr Małek (Osobisty)"
+      ],
+      "max_adjectives_per_block": 2
+    },
+    "visual_tokens": {
+      "style": "Real Workshop / Raw Engineering",
+      "no_stock_photos": true,
+      "primary_color": "#1A1A1B",
+      "radius": "0px",
+      "component_library": {
+        "buttons": [
+          "IndustrialButton",
+          "GhostButton"
+        ],
+        "molecules": [
+          "TrustTable",
+          "ObjectionKillerBox",
+          "TechSpecGrid"
+        ],
+        "animations": [
+          "IndustrialSlideUp",
+          "ChromeFlash"
+        ]
+      }
+    }
+  },
+  "business": {
+    "payment_terms": {
+      "deposit_required": false,
+      "policy_name": "Zero Deposit Policy",
+      "logic": "deposit_free"
+    },
+    "credentials": {
+      "authorization_years": 30,
+      "workshop_location": "Skawina",
+      "workshop_photo_count": 12,
+      "verifications": [
+        "Daikin Authorized Installer",
+        "Samsung Premium Partner"
+      ]
+    },
+    "contact_info": {
+      "phone": "+48 123 456 789",
+      "email": "biuro@iceservice.pl",
+      "address": {
+        "street": "Krakowska 12",
+        "city": "Skawina",
+        "zip": "32-050",
+        "region": "Małopolska"
+      }
+    },
+    "tech_seo": {
+      "web_vitals": {
+        "lcp_target": 1.2,
+        "cls_target": 0.0
+      },
+      "schemas": [
+        "LocalBusiness",
+        "FAQPage",
+        "Product"
+      ]
+    }
+  }
+}

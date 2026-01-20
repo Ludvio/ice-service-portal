@@ -1,0 +1,11 @@
+{
+  "id": "zabierzow",
+  "name": "Zabierzów",
+  "local_hook": "Ekspresowy montaż w nowym budownictwie.",
+  "main_problem": "Standard",
+  "priority": "medium",
+  "zip_codes": [
+    "32-080"
+  ],
+  "case_study_recent": "ul. Leśna (Daikin Perfera)"
+}

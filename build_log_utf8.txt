@@ -1,0 +1,35 @@
+﻿
+> web@0.1.0 build
+> next build
+
+  Γû▓ Next.js 14.2.23
+
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully
+   Linting and checking validity of types ...
+node.exe : 
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/nod
+e_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteEx 
+   ception
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Failed to compile.
+
+./src/app/page.tsx
+35:65  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`,
+ `&rdquo;`.  react/no-unescaped-entities
+35:72  Error: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`,
+ `&rdquo;`.  react/no-unescaped-entities
+
+./src/app/[...slug]/page.tsx
+19:41  Error: Unexpected any. Specify a different type.  @typescrip
+t-eslint/no-explicit-any
+42:44  Error: Comments inside children section of tag should be pla
+ced inside braces  react/jsx-no-comment-textnodes
+
+info  - Need to disable some ESLint rules? Learn more here: https:/
+/nextjs.org/docs/basic-features/eslint#disabling-rules

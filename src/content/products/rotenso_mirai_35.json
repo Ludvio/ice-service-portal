@@ -1,0 +1,20 @@
+{
+  "brand": "Rotenso",
+  "model": "M35X",
+  "capacity_kw": 3.5,
+  "specs": {
+    "seer": 9.2,
+    "scop": 5.3,
+    "energy_class": "A+++",
+    "noise_dba_min": 21,
+    "noise_dba_max": 43,
+    "warranty_years": 5
+  },
+  "engineer_verdict": "Czempion grzania (SCOP 5.3). 100% wydajności przy -15°C. Jeśli ktoś chce klimatyzacji głównie do ogrzewania domu w zimie – Mirai nie ma konkurencji w tym segmencie.",
+  "tech": [
+    "Heating at -30C",
+    "Air ionizer",
+    "Weekly timer"
+  ],
+  "source": "https://rotenso.com"
+}

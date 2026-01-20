@@ -1,0 +1,11 @@
+{
+  "id": "skawina",
+  "name": "Skawina",
+  "local_hook": "Filtracja PM2.5 w standardzie - Twój dom jako schron.",
+  "main_problem": "Industrial Dust",
+  "priority": "high",
+  "zip_codes": [
+    "32-050"
+  ],
+  "case_study_recent": "ul. Korabniki (7kW Mitsubishi)"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "wieliczka",
+  "name": "Wieliczka",
+  "local_hook": "Osuszanie i kontrola klimatu w domach jednorodzinnych.",
+  "main_problem": "High Humidity",
+  "priority": "medium",
+  "zip_codes": [
+    "32-020"
+  ],
+  "case_study_recent": "Centrum Wieliczki (Multi-split)"
+}

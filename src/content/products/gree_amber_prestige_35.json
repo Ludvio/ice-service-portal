@@ -1,0 +1,20 @@
+{
+  "brand": "Gree",
+  "model": "GWH12YD-S6DBA2A",
+  "capacity_kw": 3.5,
+  "specs": {
+    "seer": 8.5,
+    "scop": 5.1,
+    "energy_class": "A+++",
+    "noise_dba_min": 18,
+    "noise_dba_max": 43,
+    "warranty_years": 5
+  },
+  "engineer_verdict": "Pancerna jednostka. Pracuje w grzaniu do -30°C, co w Małopolsce rzadko się przyda, ale świadczy o potężnej sprężarce. Design premium w uczciwej cenie.",
+  "tech": [
+    "Double-stage compressor",
+    "Plasma Ionizer",
+    "I-FEEL"
+  ],
+  "source": "https://klimtek.pl"
+}

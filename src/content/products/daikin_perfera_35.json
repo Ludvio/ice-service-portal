@@ -1,0 +1,20 @@
+{
+  "brand": "Daikin",
+  "model": "FTXM35R",
+  "capacity_kw": 3.4,
+  "specs": {
+    "seer": 8.65,
+    "scop": 5.1,
+    "energy_class": "A+++",
+    "noise_dba_min": 19,
+    "noise_dba_max": 45,
+    "warranty_years": 3
+  },
+  "engineer_verdict": "Solidność Daikina. Funkcja Heat Boost to zbawienie jesienią – nagrzewa salon o 14% szybciej niż standardowe urządzenia. Dla tych, co cenią inżynieryjną precyzję.",
+  "tech": [
+    "Flash Streamer",
+    "2-Area Motion Eye",
+    "Heat Boost"
+  ],
+  "source": "https://daikin.eu"
+}

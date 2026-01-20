@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --engine-black: #0E0E0E;
+  --engine-gray-dark: #1A1A1B;
+  --engine-gray-mid: #2E2E2F;
+  --engine-accent: #FF5733;
+  --engine-accent-soft: rgba(255, 87, 51, 0.1);
+  --engine-border: #3E3E3F;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--engine-black)] text-gray-100 antialiased overflow-x-hidden;
+    font-family: var(--font-inter), Inter, sans-serif;
+    background-image:
+      linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply uppercase tracking-tighter font-black;
+    font-family: var(--font-inter), sans-serif;
+    /* Back to robust Inter */
+  }
+}
+
+@layer components {
+  .tech-card {
+    @apply bg-[var(--engine-gray-dark)] border border-[var(--engine-border)] relative;
+    border-radius: 0px !important;
+  }
+
+  .btn-rigor {
+    @apply px-8 py-4 bg-[var(--engine-accent)] text-white font-black uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-200 flex items-center justify-center gap-2;
+    border-radius: 0px !important;
+  }
+
+  .btn-rigor-outline {
+    @apply px-8 py-4 border-2 border-[var(--engine-border)] text-white font-black uppercase tracking-widest hover:border-white transition-all duration-200;
+    border-radius: 0px !important;
+  }
+
+  .badge-rigor {
+    @apply px-3 py-1 bg-[var(--engine-accent-soft)] border border-[var(--engine-accent)] text-[10px] font-mono font-bold uppercase tracking-widest text-[var(--engine-accent)];
+  }
+
+  .data-label {
+    @apply text-[9px] font-mono text-gray-500 uppercase tracking-widest;
+  }
+}
+
+/* Removal of any 'premium' glow effects */
+.industrial-glow {
+  text-shadow: none !important;
+}

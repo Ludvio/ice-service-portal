@@ -1,0 +1,20 @@
+{
+  "brand": "Panasonic",
+  "model": "KIT-Z35-ZKE",
+  "capacity_kw": 3.5,
+  "specs": {
+    "seer": 9.5,
+    "scop": 5.2,
+    "energy_class": "A+++",
+    "noise_dba_min": 19,
+    "noise_dba_max": 43,
+    "warranty_years": 5
+  },
+  "engineer_verdict": "Najwyższa sprawność sezonowa w zestawieniu (SEER 9.5). NanoeX Mark 3 to realna broń przeciwko smogowi w Krakowie. Inżynieryjny majstersztyk.",
+  "tech": [
+    "NanoeX Mark 3",
+    "Aerowings 2.0",
+    "Built-in Wi-Fi"
+  ],
+  "source": "https://aircon.panasonic.eu"
+}

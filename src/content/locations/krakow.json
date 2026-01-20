@@ -1,0 +1,12 @@
+{
+  "id": "krakow",
+  "name": "Kraków",
+  "local_hook": "Dyskretny montaż w kamienicach (zgodny z konserwatorem).",
+  "main_problem": "Historic Buildings / Smog",
+  "priority": "high",
+  "zip_codes": [
+    "30-001",
+    "31-001"
+  ],
+  "case_study_recent": "ul. Mogilska (3.5kW Samsung)"
+}
